@@ -3,14 +3,15 @@
 
 - 🔭 I’m currently working on **SQL & Python Projects**
 - 🌱 I’m learning **Data Analytics on PrepInsta Prime** 
-- 💬 Ask me about **MySQL, Python, Excel**
-- 📫 Connect: **https://linkedin.com/in/https://www.linkedin.com/in/yeddula-akhila-414797362
+- 💬 Ask me about **MySQL, Python, Excel, Power BI**
+- 📫 Connect with me on **[LinkedIn](https://www.linkedin.com/in/yeddula-akhila-414797362)**
 
 ### 🛠️ Languages and Tools:
 <p align="left">
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg" alt="powerbi" width="40" height="40"/>
 </p>
 
 ### 📊 GitHub Stats:
