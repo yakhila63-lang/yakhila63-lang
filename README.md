@@ -19,3 +19,4 @@
 ### 🚀 Featured Projects:
 - [IPL Analytics Dashboard](https://github.com/yakhila63-lang/IPL-Analytics-Dashboard-2008)
 - [E-Commerce Sales Analysis](https://github.com/yakhila63-lang/E-Commerce-Sales-Customer-Analysis-on-Sql)
+- [Lalitha Sales Analytics Dashboard](https://github.com/yakhila63-lang/Lalitha-Sales-Analytics-Dashboard)
